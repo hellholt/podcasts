@@ -1,5 +1,5 @@
 # 22 Hours: An American Nightmare
-https://www.omnycontent.com/d/playlist/820f09cf-2ace-4180-a92d-aa4c0008f5fb/3f7ab18c-1ed3-4a4c-a62b-aa760005453a/9e4e538f-e9d1-4ad8-bb9e-aa760005454d/podcast.rss
+# moved, not followed (Dec 19, 2026): the feed is now "American Nightmares" (later seasons); 22 Hours is complete: https://www.omnycontent.com/d/playlist/820f09cf-2ace-4180-a92d-aa4c0008f5fb/3f7ab18c-1ed3-4a4c-a62b-aa760005453a/9e4e538f-e9d1-4ad8-bb9e-aa760005454d/podcast.rss
 # Accused
 https://rss.art19.com/accused
 # American Radical
@@ -31,7 +31,7 @@ https://audioboom.com/channels/4940872.rss
 # Bring on the Weird
 https://feeds.megaphone.fm/bringontheweird
 # Broken Harts
-https://feeds.megaphone.fm/HSW2732644812
+https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/5f30fd4c-917e-4949-aa3b-ae270180bf61/7d1b3992-b61d-488d-bdf8-ae270180bf78/podcast.rss
 # Buried Bones
 https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/976825e3-37d8-4387-a0cd-b24b002d91e5/3df02c7c-f75a-4bea-abe8-b24b002d91ff/podcast.rss
 # Camp Hell: Anneewakee
@@ -49,7 +49,7 @@ https://feeds.megaphone.fm/TREE4477237774
 # Complicit, a True Mystery Podcast
 https://feeds.megaphone.fm/IMP8263092635
 # Confronting
-https://rss.art19.com/confronting-oj-simpson
+# ended; feed gone (Dec 19, 2026): https://rss.art19.com/confronting-oj-simpson
 # Convicted
 https://podsforjustice.libsyn.com/rss
 # CounterClock
@@ -93,7 +93,7 @@ https://www.omnycontent.com/d/playlist/aaea4e69-af51-495e-afc9-a9760146922b/2dcc
 # Hope in Darkness: The Josh Holt Story
 https://rss.art19.com/hope-in-darkness
 # Hunting Warhead
-https://www.spreaker.com/show/5922486/episodes/feed
+# moved, not followed (Dec 19, 2026): the feed is now "Hunting the Suicide Salesman"; Hunting Warhead is complete: https://www.spreaker.com/show/5922486/episodes/feed
 # The Idaho Massacre
 https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/7c2dc20b-580d-4663-a18b-ae2e01440392/a3f5ba46-d2b0-42a9-aafa-ae2e014403a0/podcast.rss
 # In the Dark
@@ -147,7 +147,7 @@ https://www.spreaker.com/login?redirect=https%3A%2F%2Fwww.spreaker.com%2Fcms%2Fs
 # Root of Evil: The True Story of the Hodel Family and the Black Dahlia
 https://www.omnycontent.com/d/playlist/d83f52e4-2455-47f4-982e-ab790120b954/746fc97b-db2e-4fef-919f-ab850163e13d/8264c1d0-8a91-4e78-827f-ab850163e14b/podcast.rss
 # Scamanda
-https://feeds.megaphone.fm/scamanda
+https://feeds.acast.com/public/shows/66d9aa05d740de0852b686a8
 # The Secret History of Flight 149
 https://feeds.megaphone.fm/secrethistory
 # Serial

@@ -7,7 +7,7 @@ https://grogpod.zone/feed.xml
 # Idle Thumbs
 # ended; idlethumbs.net unreachable (Dec 19, 2026): http://www.idlethumbs.net/feeds/idle-thumbs
 # Literate Gamer
-https://media.zencast.fm/literate-gamer/rss
+# ended; feed gone (Dec 19, 2026): https://media.zencast.fm/literate-gamer/rss
 # Nerdlab Games Podcast
 https://nerdlab-games.com/feed/podcast/
 # Roguelike Radio

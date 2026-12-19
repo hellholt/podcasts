@@ -11,7 +11,7 @@ https://podcasts.files.bbci.co.uk/b07dx75g.rss
 # Drilled
 https://www.spreaker.com/show/5103163/episodes/feed
 # ExploreAStory
-https://exploreastory.com/rss
+# ended; feed gone (Dec 19, 2026): https://exploreastory.com/rss
 # Freakonomics Radio
 https://feeds.simplecast.com/Y8lFbOT4
 # Hidden Brain
@@ -19,7 +19,7 @@ https://feeds.simplecast.com/kwWc0lhf
 # The Infinite Monkey Cage
 https://podcasts.files.bbci.co.uk/b00snr0w.rss
 # The Jim Rutt Show
-https://jimruttshow.blubrry.net/feed/podcast/
+https://blubrry.com/feeds/jimruttshow.xml
 # The Joy of Why
 https://api.quantamagazine.org/feed/the-joy-of-why
 # Ologies with Alie Ward

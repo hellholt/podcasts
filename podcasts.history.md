@@ -25,7 +25,7 @@ https://feed.podbean.com/historycachepodcast/feed.xml
 # The History of Rome
 https://historyofrome.libsyn.com/rss
 # The History of Sex
-https://feed.podbean.com/historyofsexpod/feed.xml
+# moved, not followed (Dec 19, 2026): complete on uller (71 episodes); the live feed is retitled "History of Sex", which would download it all again into a new folder: https://feed.podbean.com/historyofsexpod/feed.xml
 # The Industrial Revolutions
 https://www.spreaker.com/show/4819349/episodes/feed
 # The Monday American: American History Podcast

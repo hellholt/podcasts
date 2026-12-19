@@ -11,6 +11,6 @@ https://rss.art19.com/myths-and-legends
 # Nordic Mythology Podcast
 https://feeds.buzzsprout.com/666307.rss
 # Northern Myths Podcast
-https://feed.podbean.com/www.northernmyths.com/feed.xml
+# ended; feed gone (Dec 19, 2026): https://feed.podbean.com/www.northernmyths.com/feed.xml
 # Yokai Mythology
 https://anchor.fm/s/27210e68/podcast/rss

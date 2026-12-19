@@ -9,7 +9,7 @@ https://feed.podbean.com/balladofthesevendice/feed.xml
 # Beholder to No One
 https://feed.podbean.com/beholdertonoone/feed.xml
 # Beyond the Material
-https://feeds.buzzsprout.com/1903309.rss
+# ended; feed gone (Dec 19, 2026): https://feeds.buzzsprout.com/1903309.rss
 # Boards and Swords
 http://feeds.feedburner.com/BoardsandSwords
 # Cast Party: A Dungeons and Dragons Podcast
@@ -17,7 +17,7 @@ https://feeds.megaphone.fm/NSR5910490795
 # Chaotic Creations
 https://feed.podbean.com/chaoticpod/feed.xml
 # Cheaper by the Dungeon
-https://feeds.castos.com/51ko7
+# ended; feed gone (Dec 19, 2026): https://feeds.castos.com/51ko7
 # D&D Story Building Podcast
 https://dndstorybuilding.libsyn.com/rss
 # Darker Days
@@ -29,7 +29,7 @@ https://dgsociety.libsyn.com/rss
 # Of Dice & DMs
 https://feeds.soundcloud.com/users/soundcloud:users:543541722/sounds.rss
 # Dice Populi - A Tabletop Roleplaying Anthology Series
-https://feed.podbean.com/dicepopuli/feed.xml
+# feed gone, no new host found (Dec 19, 2026): https://feed.podbean.com/dicepopuli/feed.xml
 # Dice Shame
 https://diceshame.libsyn.com/DiceShame
 # The Dice Tower
@@ -37,7 +37,7 @@ https://dicetower.libsyn.com/rss
 # The Dimension Door Podcast
 https://pinecast.com/feed/dimension-door-podcast
 # Dragons Duel
-https://feeds.captivate.fm/dragons-duel/
+# ended; feed gone (Dec 19, 2026): https://feeds.captivate.fm/dragons-duel/
 # Dungeon Delve
 https://feeds.transistor.fm/dungeon-delve
 # Dungeons and Daddies
@@ -77,7 +77,7 @@ https://feeds.captivate.fm/makingamonster/
 # Mastering Dungeons
 http://misdirectedmark.com/category/podcasts/dwdd/feed/
 # Paper Worlds
-https://feeds.acast.com/public/shows/5cb4cbd4fe324a2e6bebb539
+# ended; feed gone (Dec 19, 2026): https://feeds.acast.com/public/shows/5cb4cbd4fe324a2e6bebb539
 # Plot Points
 https://plotpoints.libsyn.com/rss
 # The Polyhedron Collider Podcast
@@ -91,7 +91,7 @@ https://rolldicetakenames.com/feed/podcast
 # RPG Design Panelcast
 https://feed.podbean.com/genesisoflegend/feed.xml
 # RPG Heroes
-https://feeds.buzzsprout.com/774893.rss
+# ended; feed gone (Dec 19, 2026): https://feeds.buzzsprout.com/774893.rss
 # The RPG Show
 https://therpgshow.com/blog?format=rss
 # Save for Half
@@ -127,4 +127,4 @@ https://feeds.libsyn.com/125567/rss
 # What Would the Smart Party Do?
 https://anchor.fm/s/d8f41e50/podcast/rss
 # The XP Billionaires
-https://feed.podbean.com/xpbillionaires/feed.xml
+# ended; feed gone (Dec 19, 2026): https://feed.podbean.com/xpbillionaires/feed.xml

@@ -51,7 +51,7 @@ https://www.spreaker.com/show/6267523/episodes/feed
 # Mystery Show
 https://feeds.megaphone.fm/mysteryshow
 # Nooks and Crannies
-https://feed.podbean.com/nooksandcrannies/feed.xml
+# ended; feed gone (Dec 19, 2026): https://feed.podbean.com/nooksandcrannies/feed.xml
 # Oh No Ross and Carrie
 https://feeds.simplecast.com/ftB6Gihc
 # Planet Money

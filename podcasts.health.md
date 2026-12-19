@@ -3,7 +3,7 @@ https://anchor.fm/s/7b6fa6f0/podcast/rss
 # How to Build a Happy Life
 https://feeds.megaphone.fm/howto
 # Labyrinths: Getting Lost with Amanda Knox
-https://feeds.megaphone.fm/HSW9972842155
+# moved, not followed (Dec 19, 2026): the feed is now "Hard Knox with Amanda Knox" (283 episodes, another show); Labyrinths is complete: https://feeds.megaphone.fm/HSW9972842155
 # Maintenance Phase
 https://feeds.buzzsprout.com/1411126.rss
 # The Mental Illness Happy Hour
