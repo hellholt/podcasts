@@ -51,4 +51,4 @@ https://feeds.acast.com/public/shows/660679208268a800165a28ef
 # Slow French: Learn French With Gaëlle (~A2)
 https://anchor.fm/s/e1ba1904/podcast/rss
 # Transfert (~C1)
-http://feeds.megaphone.fm/transfert
+https://feeds.audiomeans.fr/feed/f02d124c-01fa-4ddc-a6fe-9363f52c58bc.xml

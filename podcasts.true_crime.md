@@ -19,7 +19,7 @@ https://feeds.npr.org/510326/podcast.xml
 # Beyond All Repair
 https://rss.wbur.org/violation/podcast
 # Black Hands - A Family Mass Murder
-https://www.omnycontent.com/d/playlist/67518c6e-6d4e-4cde-83f2-aa8c00461d05/1a1784c1-d005-4d8a-aae1-ae97003bef75/faedc90f-8838-47d1-a25b-ae97003bef83/podcast.rss
+https://feeds.megaphone.fm/blackhands
 # Book of Lies
 https://www.spreaker.com/show/4216099/episodes/feed
 # Borderland Crimes
@@ -33,7 +33,7 @@ https://feeds.megaphone.fm/bringontheweird
 # Broken Harts
 https://feeds.megaphone.fm/HSW2732644812
 # Buried Bones
-https://feeds.megaphone.fm/ERM1095342797
+https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/976825e3-37d8-4387-a0cd-b24b002d91e5/3df02c7c-f75a-4bea-abe8-b24b002d91ff/podcast.rss
 # Camp Hell: Anneewakee
 https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/f93e3ef1-d568-4516-9b53-ae3100473272/511b64d1-58de-4400-9bc8-ae310047327b/podcast.rss
 # The Children in the Pictures
@@ -47,7 +47,7 @@ https://feeds.simplecast.com/wHqls8d1
 # Collapse: Disaster in Surfside
 https://feeds.megaphone.fm/TREE4477237774
 # Complicit, a True Mystery Podcast
-https://feeds.resonaterecordings.com/complicit
+https://feeds.megaphone.fm/IMP8263092635
 # Confronting
 https://rss.art19.com/confronting-oj-simpson
 # Convicted
@@ -119,7 +119,7 @@ https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/d8a0
 # Murder With My Husband
 https://feeds.megaphone.fm/HSW2364749129
 # My Favorite Murder
-https://feeds.simplecast.com/dI7UJjtl
+https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/f450d41f-16bc-4ecd-8f6c-b24c004796e2/podcast.rss
 # My Fugitive
 https://feeds.megaphone.fm/CAD2765173836
 # Night Watch

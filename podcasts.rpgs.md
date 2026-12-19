@@ -85,7 +85,7 @@ https://polyhedroncollider.libsyn.com/rss
 # Rise of the Rulelords
 https://anchor.fm/s/5c713cc8/podcast/rss
 # The Roleplaying Exchange
-https://roleplayingexchange.com/feed/podcast/
+https://feed.podbean.com/roleplayingexchange/feed.xml
 # Rolling Dice & Taking Names
 https://rolldicetakenames.com/feed/podcast
 # RPG Design Panelcast
@@ -97,7 +97,7 @@ https://therpgshow.com/blog?format=rss
 # Save for Half
 https://saveforhalf.com/feed/podcast/
 # The Save or Die Podcast
-http://feeds.feedburner.com/TheSaveOrDiePodcast
+https://anchor.fm/s/f59f53d0/podcast/rss
 # The Secret Cabal Gaming Podcast
 http://cdn.thesecretcabal.com/scpodcast.xml
 # Sidekicks and Sidequests
@@ -115,7 +115,7 @@ https://tabletopgametalk.com/feed/podcast/?redirect=no
 # Tabletop Games Blog
 https://anchor.fm/s/6f3a52f4/podcast/rss
 # THACO's Hammer
-https://app.talkshoe.com/rss-thacos-hammer.xml
+https://anchor.fm/s/f67dd77c/podcast/rss
 # Thinking Critically: A D&D Discussion
 https://anchor.fm/s/39ff3aa0/podcast/rss
 # Top of the Round

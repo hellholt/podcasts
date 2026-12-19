@@ -1,7 +1,7 @@
 # Alba Salix, Royal Physician
 https://feeds.megaphone.fm/albasalix
 # Alice Isn't Dead
-http://feeds.nightvalepresents.com/aliceisntdeadpodcast
+https://feeds.simplecast.com/wJLP7GVb
 # The Bright Sessions
 https://feeds.megaphone.fm/thebrightsessions
 # Celeritas
@@ -37,7 +37,7 @@ https://victoriocity.libsyn.com/rss
 # We Fix Space Junk
 https://feeds.megaphone.fm/wefixspacejunk
 # Welcome to Night Vale
-http://feeds.nightvalepresents.com/welcometonightvalepodcast
+https://feeds.simplecast.com/byk9wCEi
 # The White Vault
 https://feeds.acast.com/public/shows/ff85aaca-80bc-4206-8c0d-cb45bcb4e332
 # Wolf 359

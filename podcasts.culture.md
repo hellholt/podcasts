@@ -1,5 +1,5 @@
 # Behind the Bastards
-https://feeds.megaphone.fm/behindthebastards
+https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/d64f756d-6d5e-4fae-b24f-ae280140ad36/podcast.rss
 # The Bitter Southerner Podcast
 https://gpb-od.streamguys1.com/gpb/bitter-southerner-itunes.xml
 # The Blindboy Podcast
@@ -45,9 +45,9 @@ https://podcasts.files.bbci.co.uk/b006qykl.rss
 # Invisibilia
 https://feeds.npr.org/510307/podcast.xml
 # The Joe Frank Podcast
-https://feeds.libsyn.com/461397/rss
+https://rss.libsyn.com/shows/461397/destinations/3892332.xml
 # MonsterTalk
-https://feeds.megaphone.fm/monstertalk
+https://www.spreaker.com/show/6267523/episodes/feed
 # Mystery Show
 https://feeds.megaphone.fm/mysteryshow
 # Nooks and Crannies
@@ -57,7 +57,7 @@ https://feeds.simplecast.com/ftB6Gihc
 # Planet Money
 https://feeds.npr.org/510289/podcast.xml
 # Q Clearance- The Hunt for QAnon
-https://feeds.megaphone.fm/HSW1112098164
+https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/18a45217-0a6c-45ac-8ac4-ae280140ad99/6acc000a-adbb-4397-b48c-ae280140ada7/podcast.rss
 # Reply All
 https://feeds.megaphone.fm/replyall
 # Reveal
@@ -69,7 +69,7 @@ https://feeds.publicradio.org/public_feeds/sold-a-story
 # Strict Scrutiny
 https://feeds.simplecast.com/EyrYWMW2
 # Stuff You Should Know
-https://feeds.megaphone.fm/stuffyoushouldknow
+https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/44710ecc-10bb-48d1-93c7-ae270180c33e/podcast.rss
 # Terrible, Thanks for Asking
 https://feeds.publicradio.org/public_feeds/terrible-thanks-for-asking/itunes/rss
 # There Might Be Cupcakes

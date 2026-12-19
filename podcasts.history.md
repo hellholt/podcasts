@@ -17,7 +17,7 @@ https://www.omnycontent.com/d/playlist/885ace83-027a-47ad-ad67-aca7002f1df8/22b0
 # Fall of Civilizations
 https://feeds.soundcloud.com/users/soundcloud:users:572119410/sounds.rss
 # Historically High
-https://feeds.buzzsprout.com/1975766.rss
+https://feeds.simplecast.com/CaXZw4Ws
 # Historium
 https://feeds.buzzsprout.com/1663594.rss
 # The History Cache
@@ -39,7 +39,7 @@ https://www.podcastone.com/podcast?categoryID2=2142
 # The Rest Is History
 https://feeds.acast.com/public/shows/031c2dcb-c66c-42b5-819e-2452031fe4f9
 # Revisionist History
-https://feeds.megaphone.fm/revisionisthistory
+https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/0d4cc74d-fff7-4b89-8818-ae32006cd7f0/podcast.rss
 # Revolutions
 https://revolutionspodcast.libsyn.com/rss
 # Slow Burn

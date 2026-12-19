@@ -1,5 +1,5 @@
 # Anne Will (~C1-C2)
-https://www.ndr.de/podcast/annewill966.xml
+# ended 2023; feed gone (Dec 19, 2026): https://www.ndr.de/podcast/annewill966.xml
 # Coffee Break German (~A1+)
 https://feeds.acast.com/public/shows/0c3c53a1-180f-435a-9453-cec3883b4ada
 # Coffee Break German Advanced (~B1-B2)
