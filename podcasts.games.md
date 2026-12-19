@@ -5,7 +5,7 @@ https://api.riverside.com/hosting/cpEmdXgg.rss
 # Grogpod Roguelike Podcast
 https://grogpod.zone/feed.xml
 # Idle Thumbs
-http://www.idlethumbs.net/feeds/idle-thumbs
+# ended; idlethumbs.net unreachable (Dec 19, 2026): http://www.idlethumbs.net/feeds/idle-thumbs
 # Literate Gamer
 https://media.zencast.fm/literate-gamer/rss
 # Nerdlab Games Podcast

@@ -11,7 +11,7 @@ https://www.podcastone.com/podcast?categoryid2=2208
 # Bardstown
 https://feeds.megaphone.fm/bardstown
 # Bear Brook
-https://bearbrook.feed.nhpr.org/
+https://feeds.megaphone.fm/TPG7540613670
 # Believe Her
 https://www.omnycontent.com/d/playlist/796469f9-ea34-46a2-8776-ad0f015d6beb/ffa1138e-0666-4787-bf08-adb4014e6cad/f1b8e1da-6f01-426f-a4e4-adb4015084a5/podcast.rss
 # Believed

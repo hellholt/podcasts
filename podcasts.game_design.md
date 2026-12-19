@@ -5,7 +5,7 @@ https://boardgamedesignlab.com/feed/podcast
 # Building the Game
 https://www.buildingthegamepodcast.com/feed/podcast/
 # Designer Notes
-https://www.idlethumbs.net/feeds/designer-notes
+# ended; idlethumbs.net unreachable (Dec 19, 2026): https://www.idlethumbs.net/feeds/designer-notes
 # Dev Game Club
 https://devgameclub.libsyn.com/rss
 # Eggplant: The Secret Lives of Games

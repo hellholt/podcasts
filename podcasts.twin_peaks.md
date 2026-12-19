@@ -11,6 +11,6 @@ https://diane.libsyn.com/rss
 # Ghostwood
 https://ghostwood.libsyn.com/rss
 # Twin Peaks Rewatch
-https://www.idlethumbs.net/feeds/twinpeaks
+# ended; idlethumbs.net unreachable (Dec 19, 2026): https://www.idlethumbs.net/feeds/twinpeaks
 # Twin Peaks Unwrapped
 https://twinpeaksunwrapped.podbean.com/feed.xml

@@ -39,7 +39,7 @@ https://feeds.feedburner.com/iceagefarmer
 # Imagined Life
 https://rss.art19.com/imagined-life
 # Important If True
-https://www.idlethumbs.net/feeds/importantiftrue
+# ended; idlethumbs.net unreachable (Dec 19, 2026): https://www.idlethumbs.net/feeds/importantiftrue
 # In Our Time
 https://podcasts.files.bbci.co.uk/b006qykl.rss
 # Invisibilia
